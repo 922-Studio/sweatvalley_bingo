@@ -4,6 +4,25 @@
 
 Eine schöne, moderne Web-Application für Multiplayer-Bingo mit WebSocket-Echtzeit-Kommunikation.
 
+```mermaid
+flowchart LR
+    P1["Player browser"] <-->|"WebSocket (Socket.io)"| S
+    P2["Player browser"] <-->|"WebSocket (Socket.io)"| S
+    subgraph DC["Docker Compose"]
+        subgraph C["Container"]
+            S["Node.js backend (Express + Socket.io)"]
+            F["React frontend (static build)"]
+            R["Game rooms"]
+            G["Bingo grid 3x3 / 4x4"]
+            W["Word list from CSV (1 hard, 1 medium, 2 easy)"]
+        end
+    end
+    S --> R
+    R --> G
+    W --> G
+    S -. "serves" .-> F
+```
+
 ## Features
 
 ✨ **3x3 oder 4x4 Bingo Grid** - Flexibles Bingo-Format
@@ -176,3 +195,7 @@ Erstellt für Sweatvalley Bingo 🎉
 ---
 
 **Viel Spaß beim Spielen!** 🎮
+
+## License
+
+License: MIT
