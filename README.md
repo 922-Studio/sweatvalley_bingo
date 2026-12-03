@@ -186,7 +186,7 @@ docker-compose up
 
 ## Lizenz
 
-MIT
+MIT, siehe [LICENSE](LICENSE)
 
 ## Autor
 
@@ -195,7 +195,3 @@ Erstellt für Sweatvalley Bingo 🎉
 ---
 
 **Viel Spaß beim Spielen!** 🎮
-
-## License
-
-License: MIT
